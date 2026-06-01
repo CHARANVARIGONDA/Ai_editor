@@ -1,0 +1,17 @@
+{
+  "id": "fffb03bc-e7e8-4b8c-8ece-725c0be0ddac",
+  "projectId": "5f6998f5-6093-42cb-8047-686a7ac03e06",
+  "filename": "WIN_20260425_13_27_01_Pro.mp4",
+  "contentType": "video/mp4",
+  "fileSize": 23109460,
+  "chunkSize": 8388608,
+  "totalChunks": 3,
+  "uploadedChunks": [
+    0,
+    1,
+    2
+  ],
+  "status": "ready",
+  "createdAt": "2026-05-14T10:48:08.630Z",
+  "updatedAt": "2026-05-14T10:48:14.314Z"
+}

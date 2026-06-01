@@ -1,0 +1,15 @@
+{
+  "id": "35bfd564-13e0-43f1-9031-18668e518b76",
+  "projectId": "00000000-0000-0000-0000-000000000001",
+  "filename": "audit-smoke.mp4",
+  "contentType": "video/mp4",
+  "fileSize": 12,
+  "chunkSize": 8388608,
+  "totalChunks": 1,
+  "uploadedChunks": [
+    0
+  ],
+  "status": "ready",
+  "createdAt": "2026-05-14T10:41:45.371Z",
+  "updatedAt": "2026-05-14T10:41:47.529Z"
+}

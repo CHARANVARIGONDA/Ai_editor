@@ -1,0 +1,15 @@
+{
+  "id": "b91b388f-c47e-4692-95a2-1f03bc72df83",
+  "projectId": "00000000-0000-0000-0000-000000000001",
+  "filename": "smoke.mp4",
+  "contentType": "video/mp4",
+  "fileSize": 12,
+  "chunkSize": 8388608,
+  "totalChunks": 1,
+  "uploadedChunks": [
+    0
+  ],
+  "status": "ready",
+  "createdAt": "2026-05-14T09:20:27.034Z",
+  "updatedAt": "2026-05-14T09:20:31.138Z"
+}
